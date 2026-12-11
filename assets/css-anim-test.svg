@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80" width="240" height="80" role="img" aria-label="CSS keyframes SVG animation test">
+  <style>
+    @keyframes slide { 0% { transform: translateX(0); } 50% { transform: translateX(160px); } 100% { transform: translateX(0); } }
+    .dot { animation: slide 3s infinite linear; }
+  </style>
+  <rect width="240" height="80" fill="#EFECE4" stroke="#848589" stroke-width="2"/>
+  <circle class="dot" cx="36" cy="36" r="14" fill="#2F5BEA"/>
+  <text x="120" y="72" text-anchor="middle" font-family="monospace" font-size="12" fill="#16171A">CSS KEYFRAME PROBE (S-02)</text>
+</svg>
